@@ -1,0 +1,18 @@
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# IDE / редактори
+.vscode/
+.idea/
+
+# Тимчасові файли
+*.log
+*.tmp
+
+# Кеш браузера / системи
+.cache/
+
+
+node_modules/
+dist/
